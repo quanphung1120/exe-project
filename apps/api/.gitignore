@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Test output
+coverage/
+.nyc_output/
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.pid.lock
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.*
+
+# Caches and temp
+.tmp/
+.temp/
+*.tsbuildinfo
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
